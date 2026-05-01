@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Blue Ótica - experiência, tecnologia e estilo para cuidar da sua visão."
+    />
+    <title>Blue Ótica</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/global.css" />
+    <link rel="stylesheet" href="./css/sections/header.css" />
+    <link rel="stylesheet" href="./css/sections/hero.css" />
+    <link rel="stylesheet" href="./css/sections/trust.css" />
+    <link rel="stylesheet" href="./css/sections/categories.css" />
+    <link rel="stylesheet" href="./css/sections/about.css" />
+    <link rel="stylesheet" href="./css/sections/products.css" />
+    <link rel="stylesheet" href="./css/sections/experience.css" />
+    <link rel="stylesheet" href="./css/sections/faq.css" />
+    <link rel="stylesheet" href="./css/sections/footer.css" />
+    <link rel="stylesheet" href="./css/responsive.css" />
+  </head>
+  <body>
+    <header class="header" id="inicio">
+      <div class="container header__content">
+        <a class="header__logo" href="#inicio" aria-label="Blue Ótica - início">
+          <img
+            src="./assets/images/logo-blue-otica.png"
+            alt="Logo Blue Ótica"
+          />
+        </a>
+
+        <nav class="nav" id="nav-menu" aria-label="Menu principal">
+          <a href="#colecoes">Coleções</a>
+          <a href="#historia">História</a>
+          <a href="#produtos">Produtos</a>
+          <a href="#experiencia">Experiência</a>
+          <a href="#duvidas">Dúvidas</a>
+        </nav>
+
+        <a
+          class="btn btn--primary header__cta"
+          href="https://wa.me/"
+          target="_blank"
+          rel="noopener"
+          >Fale conosco</a
+        >
+
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Abrir menu"
+          aria-controls="nav-menu"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-label="Banner principal Blue Ótica">
+        <img
+          src="./assets/images/hero-blue-otica.png"
+          alt="Blue Ótica - Um novo conceito para sua visão"
+        />
+      </section>
+
+      <section class="trust section-pad">
+        <div class="container trust__grid">
+          <article class="trust__item reveal">
+            <strong>Atendimento consultivo</strong
+            ><span>Escolha guiada para seu estilo e necessidade visual.</span>
+          </article>
+          <article class="trust__item reveal">
+            <strong>Produtos originais</strong
+            ><span>Armações, lentes e solares com procedência e garantia.</span>
+          </article>
+          <article class="trust__item reveal">
+            <strong>Experiência premium</strong
+            ><span>Ambiente moderno, acolhedor e sem pressa.</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="categories section-pad" id="colecoes">
+        <div class="container">
+          <div class="section-title reveal">
+            <span>Coleções</span>
+            <h1>Encontre o óculos ideal para cada momento</h1>
+            <p>
+              Uma vitrine objetiva, elegante e inspirada em uma loja online
+              moderna: categorias claras, navegação fácil e foco total na
+              escolha do cliente.
+            </p>
+          </div>
+
+          <div class="categories__grid">
+            <article class="category-card reveal">
+              <div class="category-card__icon">⌁</div>
+              <h3>Armações</h3>
+              <p>Modelos leves, resistentes e estilosos para o dia a dia.</p>
+            </article>
+            <article class="category-card reveal">
+              <div class="category-card__icon">☼</div>
+              <h3>Óculos de sol</h3>
+              <p>Proteção, presença e personalidade em um só acessório.</p>
+            </article>
+            <article class="category-card reveal">
+              <div class="category-card__icon">◎</div>
+              <h3>Lentes de contato</h3>
+              <p>Conforto visual com praticidade para sua rotina.</p>
+            </article>
+            <article class="category-card reveal">
+              <div class="category-card__icon">✦</div>
+              <h3>Coleção kids</h3>
+              <p>
+                Opções seguras, confortáveis e cheias de estilo para crianças.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="about section-pad" id="historia">
+        <div class="container about__grid">
+          <div class="about__content reveal">
+            <span class="eyebrow">Nossa história</span>
+            <h2>Tradição, confiança e tecnologia para cuidar da sua visão.</h2>
+            <p>
+              A Blue Ótica nasce com uma proposta clara: unir experiência,
+              atendimento humano e curadoria moderna para transformar a compra
+              de óculos em uma experiência simples, segura e memorável.
+            </p>
+            <p>
+              Inspirado no modelo de ótica tradicional com presença digital, o
+              site valoriza história, loja, produtos, filtros, garantia, envio
+              de receita e contato rápido.
+            </p>
+            <a class="btn btn--secondary" href="#experiencia"
+              >Conheça nossa experiência</a
+            >
+          </div>
+          <div class="about__panel reveal">
+            <div>
+              <strong>+50</strong
+              ><span>anos de inspiração no cuidado visual</span>
+            </div>
+            <div>
+              <strong>100%</strong><span>foco na experiência do cliente</span>
+            </div>
+            <div>
+              <strong>360°</strong
+              ><span>atendimento do online ao presencial</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="products section-pad" id="produtos">
+        <div class="container">
+          <div class="section-title reveal">
+            <span>Vitrine</span>
+            <h2>Produtos em destaque</h2>
+            <p>
+              Filtro visual, cards minimalistas e botões diretos para deixar a
+              jornada de compra mais fluida.
+            </p>
+          </div>
+
+          <div
+            class="products__filters reveal"
+            role="group"
+            aria-label="Filtros de produtos"
+          >
+            <button class="filter-btn active" data-filter="todos">Todos</button>
+            <button class="filter-btn" data-filter="solar">Solares</button>
+            <button class="filter-btn" data-filter="armacao">Armações</button>
+            <button class="filter-btn" data-filter="lente">Lentes</button>
+          </div>
+
+          <div class="products__grid" id="products-grid">
+            <article class="product-card reveal" data-category="solar">
+              <div class="product-card__image sunglasses"></div>
+              <span>Ray style</span>
+              <h3>Solar Classic Blue</h3>
+              <p>Proteção UV, design atemporal e acabamento premium.</p>
+              <button class="btn btn--ghost">Ver disponibilidade</button>
+            </article>
+            <article class="product-card reveal" data-category="armacao">
+              <div class="product-card__image frame"></div>
+              <span>Acetato</span>
+              <h3>Armação Aurora</h3>
+              <p>Leve, moderna e perfeita para rotina profissional.</p>
+              <button class="btn btn--ghost">Ver disponibilidade</button>
+            </article>
+            <article class="product-card reveal" data-category="lente">
+              <div class="product-card__image lens"></div>
+              <span>Conforto</span>
+              <h3>Lentes Premium</h3>
+              <p>Mais nitidez, menos reflexo e adaptação confortável.</p>
+              <button class="btn btn--ghost">Enviar receita</button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="experience section-pad" id="experiencia">
+        <div class="container">
+          <div class="section-title reveal">
+            <span>Conheça nossa loja</span>
+            <h2>Um espaço pensado nos mínimos detalhes</h2>
+          </div>
+          <div class="experience__grid">
+            <article class="experience-card reveal">
+              <h3>Conforto</h3>
+              <p>
+                Uma visita leve, agradável e consultiva, sem pressa para
+                escolher o melhor modelo.
+              </p>
+            </article>
+            <article class="experience-card reveal">
+              <h3>Tecnologia</h3>
+              <p>
+                Processos modernos para orientar a escolha das lentes e armações
+                com precisão.
+              </p>
+            </article>
+            <article class="experience-card reveal">
+              <h3>Modernidade</h3>
+              <p>
+                Visual sofisticado, minimalista e alinhado com quem busca uma
+                ótica atual.
+              </p>
+            </article>
+            <article class="experience-card reveal">
+              <h3>Segurança</h3>
+              <p>
+                Garantia, procedência e atendimento rápido para comprar com
+                tranquilidade.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="faq section-pad" id="duvidas">
+        <div class="container faq__grid">
+          <div class="faq__content reveal">
+            <span class="eyebrow">Dúvidas frequentes</span>
+            <h2>Compra simples, atendimento direto.</h2>
+            <p>
+              Incluímos funcionalidades comuns em óticas online: envio de
+              receita, verificação de disponibilidade, garantia e contato
+              rápido.
+            </p>
+          </div>
+          <div class="faq__accordion reveal">
+            <button class="accordion active">
+              Posso enviar minha receita?<span>+</span>
+            </button>
+            <div class="accordion-panel open">
+              <p>
+                Sim. O botão de contato pode direcionar o cliente para WhatsApp,
+                onde ele envia a receita e recebe orientação.
+              </p>
+            </div>
+            <button class="accordion">
+              Os produtos têm garantia?<span>+</span>
+            </button>
+            <div class="accordion-panel">
+              <p>
+                Sim. A seção de garantia reforça procedência, segurança e
+                suporte pós-compra.
+              </p>
+            </div>
+            <button class="accordion">
+              Dá para verificar disponibilidade?<span>+</span>
+            </button>
+            <div class="accordion-panel">
+              <p>
+                Sim. Os botões dos produtos simulam a ação de verificar
+                disponibilidade direto no atendimento.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__grid">
+        <div class="footer__brand">
+          <img
+            src="./assets/images/logo-blue-otica.png"
+            alt="Logo Blue Ótica"
+          />
+          <p>Um novo conceito para sua visão. Nosso foco é sua experiência.</p>
+        </div>
+        <div>
+          <h3>Menu</h3>
+          <a href="#colecoes">Coleções</a>
+          <a href="#historia">História</a>
+          <a href="#produtos">Produtos</a>
+          <a href="#experiencia">Experiência</a>
+        </div>
+        <div>
+          <h3>Informações</h3>
+          <p>Atendimento online e presencial</p>
+          <p>Belém - PA</p>
+          <p>Segunda à sexta de 09h às 18h</p>
+        </div>
+        <div>
+          <h3>Contato</h3>
+          <a href="https://wa.me/" target="_blank" rel="noopener"
+            >WhatsApp</a
+          >
+          <a href="mailto:contato@blueotica.com.br">contato@blueotica.com.br</a>
+          <a href="#inicio">Voltar ao topo</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        © 2026 Blue Ótica. Todos os direitos reservados.<br />
+        Desenvolvido por Reginaldo Lima.
+      </div>
+    </footer>
+
+    <a
+      class="whatsapp-float"
+      href="https://wa.me/"
+      target="_blank"
+      rel="noopener"
+      aria-label="Falar no WhatsApp"
+      >☏</a
+    >
+    <script src="./js/main.js"></script>
+  </body>
+</html>

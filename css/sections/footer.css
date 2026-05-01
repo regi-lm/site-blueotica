@@ -1,0 +1,7 @@
+.footer { background: var(--footer-dark); color: var(--white); padding-top: 74px; border-top: 1px solid rgba(233,214,154,.14); }
+.footer__grid { display: grid; grid-template-columns: 1.4fr .8fr .9fr .9fr; gap: 34px; }
+.footer__brand img { width: 154px; margin-bottom: 16px; filter: drop-shadow(0 14px 30px rgba(233,214,154,.14)); }
+.footer h3 { color: var(--gold); margin-bottom: 16px; }
+.footer a, .footer p { display: block; color: rgba(255,255,255,.72); margin-bottom: 10px; line-height: 1.6; }
+.footer a:hover { color: var(--gold); }
+.footer__bottom { margin-top: 54px; padding: 22px; text-align: center; color: rgba(255,255,255,.58); border-top: 1px solid rgba(255,255,255,.1); }

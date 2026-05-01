@@ -1,0 +1,31 @@
+.trust {
+  background: transparent;
+}
+.trust--floating {
+  margin-top: -34px;
+  position: relative;
+  z-index: 5;
+  padding-top: 0;
+}
+.trust__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+.trust__item {
+  padding: 28px;
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid rgba(233, 214, 154, 0.32);
+  box-shadow: var(--shadow);
+}
+.trust__item strong {
+  display: block;
+  color: var(--blue-950);
+  font-size: 1.08rem;
+  margin-bottom: 8px;
+}
+.trust__item span {
+  color: var(--muted);
+  line-height: 1.55;
+}

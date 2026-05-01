@@ -1,0 +1,68 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--footer-dark);
+  border-bottom: 1px solid rgba(233, 214, 154, 0.16);
+  box-shadow: 0 18px 44px rgba(3, 0, 25, 0.22);
+}
+.header__content {
+    padding: 40px;
+  min-height: 92px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+.header__logo {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 0;
+}
+.header__logo img {
+  width: 136px;
+  height: auto;
+  filter: drop-shadow(0 12px 28px rgba(233, 214, 154, 0.18));
+}
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  font-weight: 800;
+  color: rgba(255, 255, 255, 0.82);
+}
+.nav a {
+  position: relative;
+  font-size: 0.93rem;
+  letter-spacing: 0.01em;
+}
+.nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -9px;
+  width: 0;
+  height: 2px;
+  background: var(--gold);
+  transition: 0.25s ease;
+}
+.nav a:hover {
+  color: var(--gold);
+}
+.nav a:hover::after {
+  width: 100%;
+}
+.menu-toggle {
+  display: none;
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  border: 1px solid rgba(233, 214, 154, 0.28);
+}
+.menu-toggle span {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: var(--gold);
+  margin: 5px auto;
+}
